@@ -1,0 +1,11 @@
+[package]
+name = "ascii-wallpaper"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.86"
+description = "Procedural colored ASCII wallpapers for Linux"
+
+[dependencies]
+png = "0.18"
+smithay-client-toolkit = { version = "0.20", default-features = false, features = ["calloop"] }
+wayland-client = { version = "0.31", features = ["system"] }
